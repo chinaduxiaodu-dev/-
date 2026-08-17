@@ -1,0 +1,6 @@
+{
+  "name": "Nutrition Facts SVG Generator",
+  "description": "A professional vector Nutrition Facts Table (营养成分表) SVG generator for packaging, Adobe Illustrator, and Figma export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
